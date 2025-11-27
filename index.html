@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberShield - Cybersecurity Awareness</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">&#9632;</span>
+                <span class="logo-text">CYBER<span class="highlight">SHIELD</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" data-nav="home" class="active">Home</a></li>
+                <li><a href="#" data-nav="threats">Threats</a></li>
+                <li><a href="#" data-nav="chatbot">AI Assistant</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="section active">
+        <div class="hero">
+            <div class="hero-content">
+                <div class="glitch-container">
+                    <h1 class="glitch" data-text="CYBERSHIELD">CYBERSHIELD</h1>
+                </div>
+                <p class="hero-subtitle">Your Digital Defense Starts Here</p>
+                <p class="hero-description">Advanced cybersecurity awareness training powered by AI. Learn to identify threats, protect your data, and stay safe in the digital world.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" data-nav="chatbot">
+                        <span class="btn-icon">&#9654;</span>
+                        Launch AI Assistant
+                    </button>
+                    <button class="btn btn-secondary" data-nav="threats">
+                        <span class="btn-icon">&#9888;</span>
+                        Explore Threats
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="cyber-grid"></div>
+                <div class="floating-icons">
+                    <div class="float-icon icon-1">&#9919;</div>
+                    <div class="float-icon icon-2">&#9737;</div>
+                    <div class="float-icon icon-3">&#9888;</div>
+                    <div class="float-icon icon-4">&#9881;</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="stats-section">
+            <div class="stat-item">
+                <span class="stat-number" data-count="2200">0</span>
+                <span class="stat-label">Cyber Attacks Daily</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-count="43">0</span>
+                <span class="stat-label">% Target Small Business</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-count="95">0</span>
+                <span class="stat-label">% Human Error Caused</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-count="6">0</span>
+                <span class="stat-label">Trillion $ Annual Cost</span>
+            </div>
+        </div>
+
+        <div class="features-section">
+            <h2 class="section-title">Security <span class="highlight">Features</span></h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">&#9881;</div>
+                    <h3>AI-Powered Assistant</h3>
+                    <p>Get instant answers to your cybersecurity questions from our intelligent chatbot.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">&#9783;</div>
+                    <h3>Threat Database</h3>
+                    <p>Comprehensive information about the latest cyber threats and how to defend against them.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">&#9733;</div>
+                    <h3>Interactive Learning</h3>
+                    <p>Engage with real-world scenarios and learn best practices for online safety.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">&#9650;</div>
+                    <h3>Risk Assessment</h3>
+                    <p>Understand your vulnerability level and get personalized security recommendations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="threats" class="section">
+        <div class="threats-container">
+            <h2 class="section-title">Threat <span class="highlight">Intelligence</span></h2>
+            <p class="section-subtitle">Understanding cyber threats is the first step to defending against them</p>
+            
+            <div class="category-filters">
+                <button class="category-btn active" data-category="all">All Threats</button>
+                <button class="category-btn" data-category="attack">Attack Vectors</button>
+                <button class="category-btn" data-category="malware">Malware</button>
+                <button class="category-btn" data-category="social">Social Engineering</button>
+            </div>
+
+            <div class="threats-grid">
+                <div class="threat-card" data-threat="phishing" data-category="social">
+                    <div class="threat-icon">&#9993;</div>
+                    <div class="threat-severity high">HIGH RISK</div>
+                    <h3>Phishing Attacks</h3>
+                    <p>Deceptive emails and websites designed to steal your credentials and personal information.</p>
+                    <button class="threat-learn-btn">Learn More</button>
+                </div>
+
+                <div class="threat-card" data-threat="malware" data-category="malware">
+                    <div class="threat-icon">&#9763;</div>
+                    <div class="threat-severity high">HIGH RISK</div>
+                    <h3>Malware</h3>
+                    <p>Malicious software including viruses, trojans, and worms that compromise your systems.</p>
+                    <button class="threat-learn-btn">Learn More</button>
+                </div>
+
+                <div class="threat-card" data-threat="ransomware" data-category="malware">
+                    <div class="threat-icon">&#9749;</div>
+                    <div class="threat-severity critical">CRITICAL</div>
+                    <h3>Ransomware</h3>
+                    <p>Encrypts your files and demands payment for their release. Can devastate organizations.</p>
+                    <button class="threat-learn-btn">Learn More</button>
+                </div>
+
+                <div class="threat-card" data-threat="socialengineering" data-category="social">
+                    <div class="threat-icon">&#9786;</div>
+                    <div class="threat-severity high">HIGH RISK</div>
+                    <h3>Social Engineering</h3>
+                    <p>Psychological manipulation techniques used to trick people into revealing sensitive information.</p>
+                    <button class="threat-learn-btn">Learn More</button>
+                </div>
+
+                <div class="threat-card" data-threat="ddos" data-category="attack">
+                    <div class="threat-icon">&#9729;</div>
+                    <div class="threat-severity medium">MEDIUM RISK</div>
+                    <h3>DDoS Attacks</h3>
+                    <p>Overwhelming servers with traffic to cause service disruption and downtime.</p>
+                    <button class="threat-learn-btn">Learn More</button>
+                </div>
+
+                <div class="threat-card" data-threat="zeroday" data-category="attack">
+                    <div class="threat-icon">&#9760;</div>
+                    <div class="threat-severity critical">CRITICAL</div>
+                    <h3>Zero-Day Exploits</h3>
+                    <p>Attacks targeting unknown vulnerabilities before patches are available.</p>
+                    <button class="threat-learn-btn">Learn More</button>
+                </div>
+
+                <div class="threat-card" data-threat="identity" data-category="social">
+                    <div class="threat-icon">&#9731;</div>
+                    <div class="threat-severity high">HIGH RISK</div>
+                    <h3>Identity Theft</h3>
+                    <p>Stealing personal information to commit fraud and impersonate victims.</p>
+                    <button class="threat-learn-btn">Learn More</button>
+                </div>
+
+                <div class="threat-card" data-threat="spyware" data-category="malware">
+                    <div class="threat-icon">&#9673;</div>
+                    <div class="threat-severity medium">MEDIUM RISK</div>
+                    <h3>Spyware</h3>
+                    <p>Software that secretly monitors your activities and steals sensitive data.</p>
+                    <button class="threat-learn-btn">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="chatbot" class="section">
+        <div class="chatbot-container">
+            <div class="chat-header">
+                <div class="chat-status">
+                    <span class="status-dot"></span>
+                    <span class="status-text">CyberShield AI Online</span>
+                </div>
+                <div class="chat-actions">
+                    <button class="chat-action-btn" id="clearChat" title="Clear Chat">&#9003;</button>
+                    <button class="chat-action-btn" id="exportChat" title="Export Chat">&#9776;</button>
+                </div>
+            </div>
+
+            <div class="chat-window" id="chatWindow">
+            </div>
+
+            <div class="quick-topics">
+                <span class="quick-label">Quick Topics:</span>
+                <button class="topic-btn" data-topic="phishing">Phishing</button>
+                <button class="topic-btn" data-topic="password">Passwords</button>
+                <button class="topic-btn" data-topic="malware">Malware</button>
+                <button class="topic-btn" data-topic="ransomware">Ransomware</button>
+                <button class="topic-btn" data-topic="VPN">VPN</button>
+                <button class="topic-btn" data-topic="2FA">2FA</button>
+            </div>
+
+            <div class="chat-input-container">
+                <input type="text" id="userInput" class="chat-input" placeholder="Ask about cybersecurity..." autocomplete="off">
+                <button id="sendBtn" class="send-btn">
+                    <span>&#10148;</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal" id="threatModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-header">
+                <h2 id="modalTitle">Threat Title</h2>
+                <span class="modal-severity" id="modalSeverity">RISK LEVEL</span>
+            </div>
+            <div class="modal-body" id="modalBody">
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" id="modalAsk">Ask AI Assistant</button>
+                <button class="btn btn-secondary modal-close-btn">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-icon">&#9632;</span>
+                <span>CYBER<span class="highlight">SHIELD</span></span>
+            </div>
+            <p class="footer-text">Empowering users with cybersecurity knowledge</p>
+            <p class="footer-copyright">2024 CyberShield. Educational purposes only.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
